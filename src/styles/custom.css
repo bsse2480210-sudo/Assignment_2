@@ -1,0 +1,78 @@
+/* Product card */
+.product-image {
+  height: 200px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+/* Gradient navbar */
+.app-navbar {
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 50%, #00c6ff 100%);
+  box-shadow: 0 4px 20px rgba(37, 117, 252, 0.35);
+  padding: 0.75rem 0;
+}
+
+/* Brand */
+.app-brand {
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #fff !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* Pill-style link buttons */
+.app-navbar .nav-btn {
+  color: #fff;
+  font-weight: 600;
+  padding: 0.5rem 1.4rem !important;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(6px);
+  transition: all 0.25s ease;
+  text-align: center;
+}
+
+.app-navbar .nav-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+
+/* Active page button */
+.app-navbar .nav-btn.active {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: #4a1d6b;
+  border-color: transparent;
+  box-shadow: 0 6px 16px rgba(255, 154, 158, 0.5);
+}
+
+/* Mobile menu toggle */
+.app-navbar .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.app-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.35);
+}
+
+.product-description {
+  font-size: 0.85rem;
+}
+
+/* User card */
+.user-avatar {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+/* Optional: small hover effect for both card types */
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
